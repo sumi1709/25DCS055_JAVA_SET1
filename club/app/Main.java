@@ -1,20 +1,15 @@
 package club.app;
-
 import club.model.*;
-
 public class Main {
     public static void main(String[] args) {
-
         Membership[] members = new Membership[4];
         members[0] =new BasicMembership("Asha", 3);
         members[1] =new BasicMembership("Ravi");
         members[2] =new PremiumMembership("Meera", 6);
         members[3] =new PremiumMembership("Karan", 12);
-
         for (Membership m : members) {
             System.out.println("Created: "+ m.receipt());
         }
-
         try {
             BasicMembership tina = new BasicMembership("Tina", 0);
         } catch (InvalidDurationException e) {
@@ -42,7 +37,6 @@ public class Main {
                                 m.getName() +
                                         ": freezing not available for " + m.type());
                     }
-
                     break;
                 }
             }
